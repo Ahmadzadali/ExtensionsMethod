@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Murad\\source\\repos\\StaticStringBuilderExtensions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF4C6A0-9441-4173-A113-F8DF28DB2F97}|StaticStringBuilderExtensions\\StaticStringBuilderExtensions.csproj|c:\\users\\murad\\source\\repos\\staticstringbuilderextensions\\staticstringbuilderextensions\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF4C6A0-9441-4173-A113-F8DF28DB2F97}|StaticStringBuilderExtensions\\StaticStringBuilderExtensions.csproj|solutionrelative:staticstringbuilderextensions\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF4C6A0-9441-4173-A113-F8DF28DB2F97}|StaticStringBuilderExtensions\\StaticStringBuilderExtensions.csproj|c:\\users\\murad\\source\\repos\\staticstringbuilderextensions\\staticstringbuilderextensions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF4C6A0-9441-4173-A113-F8DF28DB2F97}|StaticStringBuilderExtensions\\StaticStringBuilderExtensions.csproj|solutionrelative:staticstringbuilderextensions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\StaticStringBuilderExtensions\\StaticStringBuilderExtensions\\Models\\Helper.cs",
+              "RelativeDocumentMoniker": "StaticStringBuilderExtensions\\Models\\Helper.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\StaticStringBuilderExtensions\\StaticStringBuilderExtensions\\Models\\Helper.cs*",
+              "RelativeToolTip": "StaticStringBuilderExtensions\\Models\\Helper.cs*",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:15:16.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\StaticStringBuilderExtensions\\StaticStringBuilderExtensions\\Program.cs",
+              "RelativeDocumentMoniker": "StaticStringBuilderExtensions\\Program.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\StaticStringBuilderExtensions\\StaticStringBuilderExtensions\\Program.cs",
+              "RelativeToolTip": "StaticStringBuilderExtensions\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:14:20.762Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

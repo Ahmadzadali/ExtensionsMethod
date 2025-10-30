@@ -1,0 +1,14 @@
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\bin\Debug\net8.0\StaticStringBuilderExtensions.exe
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\bin\Debug\net8.0\StaticStringBuilderExtensions.deps.json
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\bin\Debug\net8.0\StaticStringBuilderExtensions.runtimeconfig.json
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\bin\Debug\net8.0\StaticStringBuilderExtensions.dll
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\bin\Debug\net8.0\StaticStringBuilderExtensions.pdb
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.AssemblyInfoInputs.cache
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.AssemblyInfo.cs
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.csproj.CoreCompileInputs.cache
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.dll
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\refint\StaticStringBuilderExtensions.dll
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.pdb
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\StaticStringBuilderExtensions.genruntimeconfig.cache
+C:\Users\Murad\source\repos\StaticStringBuilderExtensions\StaticStringBuilderExtensions\obj\Debug\net8.0\ref\StaticStringBuilderExtensions.dll
